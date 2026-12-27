@@ -1,0 +1,4 @@
+libc = :/libc
+libcxx = :/libcxx
+libcxxabi = :/libcxxabi
+libsycl = :/libsycl
